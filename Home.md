@@ -4,7 +4,7 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses.
 List of features needed for the minimum viable product, MVP
 
 ## [Layout](https://github.com/scorbz9/lair--bnb/wiki/Layout)
-Initial wireframes for each view
+Wireframes for each view
 
 ## [Database Schema](https://github.com/scorbz9/lair--bnb/wiki/Database-Schema)
 Schema for the database (PostgreSQL)
