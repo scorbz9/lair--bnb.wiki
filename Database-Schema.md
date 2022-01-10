@@ -15,8 +15,8 @@
 | id          | int       | pk           |
 | userId      | int       | fk, not null |
 | spotId      | int       | fk, not null |
-| start_date  | date      | not null     |
-| end_date    | date      | not null     |
+| startDate  | date      | not null     |
+| endDate    | date      | not null     |
 
 `userId` references users table,
 `spotId` references spots table
