@@ -2,7 +2,6 @@
 # <strong>Users:</strong>
 * ```POST /api/users``` - User signup
 * ```POST /api/session``` - User login
-* ```DELETE /api/session``` - User logout
 * ```POST /api/session/demo``` - Demo user login
 
 # <strong>Spots:</strong>
