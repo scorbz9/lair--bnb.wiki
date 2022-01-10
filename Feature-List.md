@@ -6,7 +6,7 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and 
 * Users can use a demo log in to try the site
 * Users can't use certain features without logging in
 * Logged out users are directed to a splash page with information about available spots. The navbar contains a button to become a host and a dropdown button containing sign up and sign in buttons
-* Logged in users are directed to the same splash page. The navbar contains a button to become a host and a dropdown button with profile information and a logout button.
+* Logged in users are directed to the same splash page. The navbar contains a button to become a host and a dropdown button with profile information and a logout button
 
 ## 2. Hosting on Heroku
 
