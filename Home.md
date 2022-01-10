@@ -1,6 +1,4 @@
-This example will be based off of Goodreads.
-
-Jollyjingles, a Goodreads clone, allows users to create and share reviews of holiday jingles.
+Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses.
 
 ## [Feature List](https://github.com/scorbz9/Jolly-Jingles/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
