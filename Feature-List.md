@@ -1,22 +1,22 @@
-# MVP List
-jollyjingles, a goodreads clone, is a website for users to save and share holiday-themed songs and engage in light discussion.
+# Feature List
+Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and register their own lairs for reservations.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site
 * Users can't use certain features without logging in
-* Logged in users are directed to their profile page which displays their collection of jingles and reviews
-* Logged out users are directed to a page displaying several jingles
+* Logged out users are directed to a splash page with information about available spots. The navbar contains a button to become a host and a dropdown button containing sign up and sign in buttons
+* Logged in users are directed to the same splash page. The navbar contains a dropdown button with profile information and a logout button. If the user is a host, they will not have access to the become a host button.
 
 ## 2. Hosting on Heroku
 
-## 3. Jingles
-* Users can view jingle information 
+## 3. Spots
+* Users can view spot information 
 * Logged in users can access their collection using the 'My Jingles' link
 * Users can perform searches by jingle name
 
-## 4. My Jingles
-* Logged in users can access saved jingles
+## 4. Bookings
+* Logged in users can create bookings for spots
 * Logged in users can see their list of collections and add new collections
 * Logged in users can rate jingles 
 * Logged in users can view, write, edit, or delete reviews
