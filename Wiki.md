@@ -1,5 +1,3 @@
-# Welcome to the Jollyjingles wiki!
-
 This example will be based off of Goodreads.
 
 Jollyjingles, a Goodreads clone, allows users to create and share reviews of holiday jingles.
