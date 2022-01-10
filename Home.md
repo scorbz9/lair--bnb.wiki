@@ -9,8 +9,8 @@ Initial wireframes for each view
 ## [Database Schema](https://github.com/scorbz9/lair--bnb/wiki/Database-Schema)
 Schema for the database (PostgreSQL)
 
-## [Frontend Routes](https://github.com/scorbz9/Jolly-Jingles/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/scorbz9/lair--bnb/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
-## [API Documentation](https://github.com/scorbz9/Jolly-Jingles/wiki/API-Documentation)
+## [API Documentation](https://github.com/scorbz9/lair--bnb/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
