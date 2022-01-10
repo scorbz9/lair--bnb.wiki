@@ -7,7 +7,7 @@ List of features needed for the minimum viable product, MVP
 Initial wireframes for each view
 
 ## [Database Schema](https://github.com/scorbz9/lair--bnb/wiki/Database-Schema)
-Schema for the database (PostgresQL)
+Schema for the database (PostgreSQL)
 
 ## [Frontend Routes](https://github.com/scorbz9/Jolly-Jingles/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
