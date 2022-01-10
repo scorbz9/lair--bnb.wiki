@@ -12,7 +12,7 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and 
 
 ## 3. Spots
 * Users can view spot information 
-* Logged in users can become hosts, allowing them to add, update, and delete their own spots
+* Logged in users can become hosts, allowing them to view, add, update, and delete their own spots
 
 ## 4. Bookings
 * Logged in users can create a booking from the spot information view
