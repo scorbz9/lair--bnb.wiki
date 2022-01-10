@@ -1,23 +1,23 @@
 ## User-facing routes
-## ``` /login```
+## ```/login```
 ##  Log in page
  This page displays a log in form
 
 * ```GET /login ```
 * ```POST /api/session```
 
-## ``` /signup ```
+## ```/signup ```
  This page displays a signup form.
 
 ## Sign up page
-* ``` GET /signup ```
-* ``` POST /api/users```
+* ```GET /signup ```
+* ```POST /api/users```
 
 ## ```/```
 This page displays information regarding available bookings, as well as a navbar with search and login/signup or logout buttons. 
 * ```GET / ```
 * ```POST /api/session```
-* ``` DELETE /api/session```
+* ```DELETE /api/session```
 
 ## ```/spots/:spotId```
 A user can view information for a particular spot.
