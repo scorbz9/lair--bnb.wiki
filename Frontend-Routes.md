@@ -29,7 +29,7 @@
 
 * ```GET /spots/:spotId```
 
-## ```GET /spots/:spotId``` - Spot information view
+## ```GET /spots/:spotId``` - Spot information page
  This page allows a user to view information and reviews for a particular spot. Logged in users can create bookings, as well as create, update, and delete reviews.
 
 * ```POST /bookings```
@@ -37,7 +37,7 @@
 * ```PUT /spots/:spotId/reviews/:reviewId```
 * ```DELETE /spots/:spotId/reviews/:reviewId```
 
-## ```GET /bookings``` - Logged in user's current bookings view
+## ```GET /bookings``` - Logged in user's current bookings page
  This page allows a logged in user to view, update, and delete their current bookings.
 
 * ```PUT /bookings/:bookingId```
