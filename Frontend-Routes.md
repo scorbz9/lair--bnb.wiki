@@ -1,7 +1,8 @@
 ## User-facing routes
 
 ## Navbar
- Available on all pages, contains links to login, sign up, logout, and become a host pages.
+ Available on all pages. For logged out users, contains links to login and signup. For logged in users, contains links to become a host page and a profile button with user info and logout button.
+
 * ```GET /login```
 * ```GET /signup```
 * ```DELETE /api/session```
@@ -24,7 +25,7 @@
 ## Become a host page
  This page allows a user to register their own spot
 
-* ```POST /api/users/host```
+* ```POST /spots```
 
 ## ```/```
 ## Splash page
@@ -35,6 +36,7 @@
 ## ```/spots/:spotId```
 A user can view information for a particular spot.
 
+* ```POST /bookings```
 * ```POST /spots/:spotId/reviews```
 * ```PUT /spots/:spotId/reviews/:reviewId```
 * ```DELETE /spots/:spotId/reviews/:reviewId```
