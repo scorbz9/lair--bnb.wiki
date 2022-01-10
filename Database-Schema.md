@@ -8,6 +8,10 @@
 | hashedPassword | varchar(50) | not null         |
 | host           | boolean     | not null         |
 
+## Hosts
+
+
+
 ## Bookings
 
 | column name | data type | details      |
@@ -39,9 +43,12 @@
 | column name | data type    | details  |
 |-------------|--------------|----------|
 | id          | int          | pk       |
+| userId      | int          | fk       |
 | description | varchar(250) | not null |
-| address     | varchar(250) | not null |
+| address     | varchar(50)  | not null |
 | avg_rating  | int(2, 1)    | not null |
+
+`userId` references users table, identifies the host of the spot
 
 ## Images
 
