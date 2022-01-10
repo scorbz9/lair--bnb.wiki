@@ -8,10 +8,6 @@
 | hashedPassword | varchar(50) | not null         |
 | host           | boolean     | not null         |
 
-## Hosts
-
-
-
 ## Bookings
 
 | column name | data type | details      |
