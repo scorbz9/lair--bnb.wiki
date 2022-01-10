@@ -31,6 +31,12 @@
 
 * ```GET /spots/:spotId```
 
+## ```GET /spots```
+ This page displays information for the logged in host's registered spots. A logged in host can update or delete their spots.
+
+* ```PUT /spots/:spotId```
+* ```DELETE /spots/:spotId```
+
 ## ```GET /spots/:spotId``` - Spot information page
  This page allows a user to view information and reviews for a particular spot. Logged in users can create bookings, as well as create, update, and delete reviews.
 
