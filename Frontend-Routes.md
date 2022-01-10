@@ -8,8 +8,7 @@
 * ```DELETE /api/session```
 * ```GET /host```
 
-## ```/login```
-##  Log in page
+##  ```/login``` - Log in page
  This page displays a log in form.
 
 * ```POST /api/session```
