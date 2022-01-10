@@ -1,4 +1,4 @@
-Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses.
+**Lairbnb**, an Airbnb clone, allows users to reserve bookings for scary houses.
 
 ## [Feature List](https://github.com/scorbz9/lair--bnb/wiki/Feature-List)
 List of features needed for the minimum viable product
