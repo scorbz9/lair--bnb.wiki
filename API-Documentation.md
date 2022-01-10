@@ -1,21 +1,25 @@
 # API-Routes
 # <strong>Users:</strong>
-* ```POST /api/users ``` - User signup
-* ```GET /api/users/:userId ``` - A logged in user can view their my jingles list.
+* ```POST /api/users``` - User signup
+* ```POST /api/session``` - User login
+* ```DELETE /api/session``` - User logout
+* ```POST /api/session/demo``` - Demo user login
 
-# <strong>Jingles:</strong>
-* ``` GET /api/ ``` - A user can view a list of all jingles
-* ``` GET /api/jingles/:jingleId ``` - A user can view a single jingle
-* ``` POST /api/users/:userId/jinglelists/:jingleListId ``` - A user can add a jingle to a jinglelist
-* ``` DELETE /api/users/:userId/jinglelists/:jingleListId/jingles/:jingleId``` - A user can remove a jingle from a jinglelist
+# <strong>Spots:</strong>
+* ```GET /``` - A user can view a list of spots available for booking
+* ```GET /spots/:spotId``` - A user can view information for a particular spot
+* ```POST /spots/:spotId``` - A user can become a host and register their own spot
+* ```PUT /spots/:spotId``` - A host can edit information for their own spots
+* ```DELETE /spots/:spotId``` - A host can delete their own spots
 
-# <strong>Jingle List:</strong>
-* ``` GET /api/users/:userId/jinglelists/:jingleListId ``` - A logged in user can view a specific jingle list.
-* ``` POST /api/users/:userId/jingleLists ``` - A logged in user can create a new jingle list.
-* ``` DELETE /api/users/:userId/jingleLists/:jingleListId ``` A logged in user can delete a jingle list they own.
+# <strong>Bookings:</strong>
+* ```GET /bookings``` - A logged in user can view their current bookings
+* ```POST /bookings``` - A logged in user can create a booking for a particular spot
+* ```PUT /bookings``` A logged in user can edit their bookings
+* ```DELETE /bookings``` A logged in user can delete their bookings
 
 # <strong>Reviews:</strong>
-* ``` GET /api/jingles/:jingleId/reviews ``` - A user can view all reviews for a single jingle.
-* ``` POST /api/jingles/:jingleId/reviews ``` - A logged in user can create a review for a single jingle.
-* ``` PATCH /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can edit a review if it belongs to them. (BONUS /OPTIONAL)
-* ``` DELETE /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can delete a review if it belongs to them.
+* ```GET /spots/:spotId/reviews``` - A logged in user can view a list of reviews for a particular spot
+* ```POST /spots/:spotId/reviews``` - A logged in user can create a review for a particular spot
+* ```PUT /spots/:spotId/reviews/:reviewId``` - A logged in user can edit their reviews
+* ```DELETE /spots/:spotId/reviews/:reviewId``` - A logged in user can delete their reviews
