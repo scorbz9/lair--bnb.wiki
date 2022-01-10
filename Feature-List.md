@@ -28,10 +28,10 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and 
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
+* Discussion of two features that show off technical abilities
+* Discussion of both challenges faced and the way they were solved
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
-* Users can perform searches by spot name (BONUS)
+* Users can perform searches by spot name
 * Google maps on search
