@@ -14,25 +14,22 @@
 * ```POST /api/session```
 * ```POST /api/session/demo```
 
-## ```/signup```
-## Sign up Page
+## ```/signup``` - Sign up Page
  This page displays a signup form.
 
 * ```POST /api/users```
 
-## ```/host```
-## Become a host page
+## ```/host``` - Become a host page
  This page allows a user to register their own spot
 
 * ```POST /spots```
 
-## ```/```
-## Splash page
+## ```/``` - Splash page
  This page displays information regarding available bookings.
 
 * ```GET /spots/:spotId```
 
-## ```/spots/:spotId```
+## ```/spots/:spotId``` - Spot information view
 A user can view information for a particular spot.
 
 * ```POST /bookings```
@@ -40,7 +37,7 @@ A user can view information for a particular spot.
 * ```PUT /spots/:spotId/reviews/:reviewId```
 * ```DELETE /spots/:spotId/reviews/:reviewId```
 
-## ```/bookings```
+## ```/bookings``` - Logged in user's current bookings view
 A logged in user can view, create and delete their jinglelists, remove jingles from their jinglelist, and post/delete reviews of jingles. A logged in user can edit their review (BONUS), as well as view a navigation bar with a logout button. 
 
 * ```GET /users/:userId/jingleLists/:jingleListId```
