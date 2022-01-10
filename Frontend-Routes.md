@@ -1,6 +1,6 @@
 ## User-facing routes
 
-## Navbar
+## ```Navbar```
  Available on all pages. For logged out users, contains links to login and signup. For logged in users, contains links to become a host page and a profile dropdown containing user info and a logout button.
 
 * ```GET /login```
