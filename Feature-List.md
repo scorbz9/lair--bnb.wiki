@@ -6,27 +6,21 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and 
 * Users can use a demo log in to try the site
 * Users can't use certain features without logging in
 * Logged out users are directed to a splash page with information about available spots. The navbar contains a button to become a host and a dropdown button containing sign up and sign in buttons
-* Logged in users are directed to the same splash page. The navbar contains a dropdown button with profile information and a logout button. If the user is a host, they will not have access to the become a host button.
+* Logged in users are directed to the same splash page. The navbar contains a button to become a host and a dropdown button with profile information and a logout button.
 
 ## 2. Hosting on Heroku
 
 ## 3. Spots
 * Users can view spot information 
-* Logged in users can access their collection using the 'My Jingles' link
-* Users can perform searches by jingle name
+* Logged in users become hosts, allowing them to add, update, and delete their own spots
 
 ## 4. Bookings
-* Logged in users can create bookings for spots
-* Logged in users can see their list of collections and add new collections
-* Logged in users can rate jingles 
-* Logged in users can view, write, edit, or delete reviews
+* Logged in users can create a booking from the spot information view
+* Logged in users can view, edit, or delete bookings from the bookings view
 
 ## 5. Reviews
-* Logged in users can view write, edit, or delete reviews from the 'My Jingles' page
-* Logged out users can access a review section in each song information page
-
-## 6. Add to My Jingles
-* Logged in users can add to their collections from the jingle information page
+* Users can view reviews for a particular spot through the spot information view
+* Logged in users can write, edit, or delete reviews for a particular spot
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
@@ -39,5 +33,5 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and 
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
-* Search across multiple models (we will implement a search feature by just jingle title, bonus will be search by multiple models such as artist/album name)
-* Tags
+* Users can perform searches by spot name (BONUS)
+* Google maps on search
