@@ -3,6 +3,7 @@
 ## ```Navbar```
  Available on all pages. For logged out users, contains links to login and signup. For logged in users, contains links to become a host page and a profile dropdown containing links to 'My Bookings' and 'My Spots' and a logout button.
 
+* ```GET /```
 * ```GET /login```
 * ```GET /signup```
 * ```DELETE /api/session```
