@@ -17,6 +17,9 @@
 | start_date  | date      | not null     |
 | end_date    | date      | not null     |
 
+`userId` references users table,
+`spotId` references spots table
+
 ## Reviews
 
 | column name | data type    | details      |
@@ -26,6 +29,9 @@
 | spotId      | int          | fk, not null |
 | message     | varchar(250) | not null     |
 | star_rating | int(2, 1)    | not null     |
+
+`userId` references users table,
+`spotId` references spots table
 
 ## Spots
 
@@ -44,6 +50,8 @@
 | spotId      | int          | fk, not null |
 | img         | varchar(250) | not null     |
 
+`spotId` references spots table
+
 ## Amenities
 
 | column name | data type | details      |
@@ -61,3 +69,5 @@
 | wifi        | boolean   | not null     |
 | parking     | boolean   | not null     |
 | kitchen     | boolean   | not null     |
+
+`spotId` references spots table
