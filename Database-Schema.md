@@ -5,7 +5,8 @@
 | id             | int         | pk               |
 | username       | varchar(50) | unique, not null |
 | email          | varchar(50) | unique, not null |
-| hashedPassword | varchar(60) | not null         |
+| hashedPassword | varchar(50) | not null         |
+| host           | boolean     | not null         |
 
 ## Bookings
 
