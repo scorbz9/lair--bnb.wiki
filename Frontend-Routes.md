@@ -1,12 +1,14 @@
 ## User-facing routes
 
 ## ```Navbar```
- Available on all pages. For logged out users, contains links to login and signup. For logged in users, contains links to become a host page and a profile dropdown containing user info and a logout button.
+ Available on all pages. For logged out users, contains links to login and signup. For logged in users, contains links to become a host page and a profile dropdown containing links to 'My Bookings' and 'My Spots' and a logout button.
 
 * ```GET /login```
 * ```GET /signup```
 * ```DELETE /api/session```
 * ```GET /host```
+* ```GET /bookings```
+* ```GET /spots```
 
 ##  ```GET /login``` - Log in page
  This page displays a log in form.
