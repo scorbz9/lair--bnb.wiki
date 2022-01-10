@@ -8,43 +8,39 @@
 * ```DELETE /api/session```
 * ```GET /host```
 
-##  ```/login``` - Log in page
+##  ```GET /login``` - Log in page
  This page displays a log in form.
 
 * ```POST /api/session```
 * ```POST /api/session/demo```
 
-## ```/signup``` - Sign up Page
+## ```GET /signup``` - Sign up Page
  This page displays a signup form.
 
 * ```POST /api/users```
 
-## ```/host``` - Become a host page
- This page allows a user to register their own spot
+## ```GET /host``` - Become a host page
+ This page displays a form that allows the user to register their own spot for bookings.
 
 * ```POST /spots```
 
-## ```/``` - Splash page
- This page displays information regarding available bookings.
+## ```GET /``` - Splash page
+ This page displays spots available for booking.
 
 * ```GET /spots/:spotId```
 
-## ```/spots/:spotId``` - Spot information view
-A user can view information for a particular spot.
+## ```GET /spots/:spotId``` - Spot information view
+ This page allows a user to view information and reviews for a particular spot. Logged in users can create, update, and delete reviews.
 
 * ```POST /bookings```
 * ```POST /spots/:spotId/reviews```
 * ```PUT /spots/:spotId/reviews/:reviewId```
 * ```DELETE /spots/:spotId/reviews/:reviewId```
 
-## ```/bookings``` - Logged in user's current bookings view
-A logged in user can view, create and delete their jinglelists, remove jingles from their jinglelist, and post/delete reviews of jingles. A logged in user can edit their review (BONUS), as well as view a navigation bar with a logout button. 
+## ```GET /bookings``` - Logged in user's current bookings view
+ This page allows a logged in user to view, create, update, and delete their current bookings.
 
-* ```GET /users/:userId/jingleLists/:jingleListId```
-* ```POST /users/:userId/jingleLists```
-* ```DELETE /users/:userId/jingleLists/:jingleListId```
-* ```DELETE /users/:userId/jingleLists/:jingleListId/jingles/:jingleId```
-* ```DELETE /users/:userId/jingles/:jingleId/reviews/:reviewId```
-* ```POST /users/:userId/jingles/:jingleId/reviews/:reviewId```
-* ```PUT /users/:userId/jingles/:jingleId/reviews/:reviewId```
+* ```POST /bookings```
+* ```PUT /bookings/:bookingId```
+* ```DELETE /bookings/:bookingId```
 
