@@ -1,1 +1,1 @@
-TODO
+![](file:///C:/Users/scorb/OneDrive/Pictures/lair--bnb%20db%20schema.png)
