@@ -27,3 +27,37 @@
 | message     | varchar(250) | not null     |
 | star_rating | int(2, 1)    | not null     |
 
+## Spots
+
+| column name | data type    | details  |
+|-------------|--------------|----------|
+| id          | int          | pk       |
+| description | varchar(250) | not null |
+| address     | varchar(250) | not null |
+| avg_rating  | int(2, 1)    | not null |
+
+## Images
+
+| column name | data type    | details      |
+|-------------|--------------|--------------|
+| id          | int          | pk           |
+| spotId      | int          | fk, not null |
+| img         | varchar(250) | not null     |
+
+## Amenities
+
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | int       | pk           |
+| spotId      | int       | fk, not null |
+| hair_dryer  | boolean   | not null     |
+| hot_water   | boolean   | not null     |
+| hangers     | boolean   | not null     |
+| bed_linens  | boolean   | not null     |
+| iron        | boolean   | not null     |
+| tv          | boolean   | not null     |
+| heating     | boolean   | not null     |
+| smoke_alarm | boolean   | not null     |
+| wifi        | boolean   | not null     |
+| parking     | boolean   | not null     |
+| kitchen     | boolean   | not null     |
