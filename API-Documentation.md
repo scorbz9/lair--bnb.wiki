@@ -7,9 +7,9 @@
 
 # <strong>Spots:</strong>
 * ```GET /``` - A user can view a list of spots available for booking
-* ```GET /spots``` - A host can view a list of their own spots
+* ```GET /api/spots``` - A host can view a list of their own spots
 * ```GET /spots/:spotId``` - A user can view information for a particular spot
-* ```POST /spots/:spotId``` - A user can become a host and register their own spot
+* ```POST /api/spots``` - A user can become a host and register their own spot
 * ```PUT /spots/:spotId``` - A host can edit information for their own spots
 * ```DELETE /spots/:spotId``` - A host can delete their own spots
 
