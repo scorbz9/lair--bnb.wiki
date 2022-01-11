@@ -42,7 +42,7 @@
 | userId       | int          | fk       |
 | description  | varchar(250) | not null |
 | address      | varchar(100) | not null |
-| pricePerNight| varchar(100) | not null |
+| pricePerNight| int          | not null |
 
 `userId` references users table, identifies the host of the spot
 
