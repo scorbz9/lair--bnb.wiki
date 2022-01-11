@@ -52,7 +52,7 @@
 |-------------|--------------|--------------|
 | id          | int          | pk           |
 | spotId      | int          | fk, not null |
-| imgURL      | varchar(250) | not null     |
+| imageURL    | varchar(250) | not null     |
 
 `spotId` references spots table
 
