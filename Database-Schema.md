@@ -15,8 +15,8 @@
 | id          | int       | pk           |
 | userId      | int       | fk, not null |
 | spotId      | int       | fk, not null |
-| startDate  | date      | not null     |
-| endDate    | date      | not null     |
+| startDate   | date      | not null     |
+| endDate     | date      | not null     |
 
 `userId` references users table,
 `spotId` references spots table
@@ -41,7 +41,7 @@
 | id          | int          | pk       |
 | userId      | int          | fk       |
 | description | varchar(250) | not null |
-| address     | varchar(50)  | not null |
+| address     | varchar(100) | not null |
 
 `userId` references users table, identifies the host of the spot
 
