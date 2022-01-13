@@ -3,9 +3,6 @@
 ## [Feature List](https://github.com/scorbz9/lair--bnb/wiki/Feature-List)
 List of features needed for the minimum viable product
 
-## [Layout](https://github.com/scorbz9/lair--bnb/wiki/Layout)
-Wireframes for each view
-
 ## [Database Schema](https://github.com/scorbz9/lair--bnb/wiki/Database-Schema)
 Schema for the PostgreSQL database
 
